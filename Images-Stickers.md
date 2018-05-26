@@ -1,0 +1,1 @@
+You need to provide a Bitmap to add you Images  `mPhotoEditor.addImage(bitmap);`
