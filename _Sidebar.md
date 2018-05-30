@@ -5,6 +5,7 @@
 
 - **Features**
     - [Drawing](https://github.com/burhanrashid52/PhotoEditor/wiki/Drawing)
+    - [Filter](https://github.com/burhanrashid52/PhotoEditor/wiki/Filter)
     - [Text](https://github.com/burhanrashid52/PhotoEditor/wiki/Text)
     - [Emoji](https://github.com/burhanrashid52/PhotoEditor/wiki/Emoji)
     - [Images/Stickers](https://github.com/burhanrashid52/PhotoEditor/wiki/Images-Stickers)
