@@ -1,7 +1,7 @@
-   You need to provide a file with callback method when an edited image is saved
+You can save image as a file which needs to provide a file path with callback method when an edited image is saved
    
    ```
-    mPhotoEditor.saveImage(filePath, new PhotoEditor.OnSaveListener() {
+    mPhotoEditor.saveAsFile(filePath, new PhotoEditor.OnSaveListener() {
                     @Override
                     public void onSuccess(@NonNull String imagePath) {
                        Log.e("PhotoEditor","Image Saved Successfully");
@@ -13,3 +13,20 @@
                     }
                 });
 ```
+
+You can also save image as a bitmap using saveAsBitmap provides a callback with saved bitmap
+
+  ```
+    mPhotoEditor.saveAsBitmap(new PhotoEditor.OnSaveBitmap() {
+                    @Override
+                    public void onBitmapReady(@NonNull Bitmap saveBitmap) {
+                       Log.e("PhotoEditor","Image Saved Successfully");
+                    }
+
+                    @Override
+                    public void onFailure(@NonNull Exception exception) {
+                        Log.e("PhotoEditor","Failed to save Image");
+                    }
+                });
+```
+
