@@ -1,8 +1,9 @@
-A Photo Editor library with simple, easy support for image editing using paints,text,emoji and Sticker like stories.
+A Photo Editor library with simple, easy support for image editing using paints, text, emoji, and Sticker like stories.
 
 ## Features
 
-- [**Drawing**](#drawing) on image with option to change its Brush's Color,Size,Opacity and Erasing.
+- [**Drawing**](#drawing) on the image with the option to change its Brush's Color, Size, Opacity and Erasing.
+- Apply [**Filter**](#filter) on image using MediaEffect
 - Adding/Editing [**Text**](#text) with option to change its Color with Custom Fonts.
 - Adding [**Emoji**](#emoji) with Custom Emoji Fonts.
 - Adding [**Images/Stickers**](#adding-imagesstickers)
