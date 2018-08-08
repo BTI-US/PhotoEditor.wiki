@@ -33,7 +33,7 @@ You can also save image as a bitmap using saveAsBitmap provides a callback with 
 ```
 
 ## Saving with Options
-
+You can also provide your custom options while saving the edited image. You need to use the SaveSettings shown below.
 
   ```
    SaveSettings saveSettings = new SaveSettings.Builder()
