@@ -36,7 +36,7 @@ new TextStyleBuilder()
       .withTextAppearance(144)
       .applyStyle(textView);
 ```
-- apply style while adding text
+- Apply style while adding text
 ```
 TextStyleBuilder styleBuilder = new TextStyleBuilder()
                                       .withTextColor(colorCode);
