@@ -22,3 +22,17 @@ In order to edit the text you need the view which you will reacive in you PhotoE
 Now you can edit the text with a view like this
 
 `mPhotoEditor.editText(rootView, inputText, colorCode);`
+
+## Customize Text using TextStyleBuilder
+
+Added Text style builder for add and edit text
+```
+new TextStyleBuilder()
+      .withTextColor(123)
+      .withTextSize(12f)
+      .withGravity(3)
+      .withTextFont(Typeface.DEFAULT)
+      .withBackgroundColor(321)
+      .withTextAppearance(144)
+      .applyStyle(textView);
+```
