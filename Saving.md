@@ -39,6 +39,8 @@ You can also provide your custom options while saving the edited image. You need
    SaveSettings saveSettings = new SaveSettings.Builder()
                         .setClearViewsEnabled(true)
                         .setTransparencyEnabled(true)
+                        .setCompressFormat(compressFormat)
+                        .setCompressQuality(compressQuality)
                         .build();
 
     mPhotoEditor.saveAsFile(filePath,saveSettings,new PhotoEditor.OnSaveListener() {
