@@ -25,7 +25,7 @@ Now you can edit the text with a view like this
 
 ## Customize Text using TextStyleBuilder
 
-Added Text style builder for add and edit text
+- Added Text style builder for add and edit text
 ```
 new TextStyleBuilder()
       .withTextColor(123)
@@ -35,4 +35,11 @@ new TextStyleBuilder()
       .withBackgroundColor(321)
       .withTextAppearance(144)
       .applyStyle(textView);
+```
+- apply style while adding text
+```
+TextStyleBuilder styleBuilder = new TextStyleBuilder()
+                                      .withTextColor(colorCode);
+
+mPhotoEditor.addText(inputText, styleBuilder);
 ```
